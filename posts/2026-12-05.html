@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr" class="carrousel"><head><meta charset="utf-8"><link rel="stylesheet" href="../gabarits/style.css">
+<style>
+.contenu.grand .colonne { padding: 40px 44px 20px; }
+.contenu.grand .colonne h2 { font-size: 44px; margin-bottom: 30px; }
+.contenu.grand .colonne li { font-size: 36px; line-height: 1.3; margin: 0 0 32px 36px; }
+.colonne.non li::marker { color: var(--rouge); }
+.colonne.oui li::marker { color: var(--vert); }
+.reperes { display: flex; gap: 16px; margin-top: 40px; flex-wrap: wrap; }
+.reperes span { border: 2px solid #3a4a62; color: var(--sur-nuit); border-radius: 999px; padding: 10px 24px; font-size: 26px; font-weight: 600; }
+.schema { display: flex; gap: 24px; }
+.schema div { flex: 1; border-radius: 18px; padding: 30px 30px; font-size: 30px; line-height: 1.32; font-weight: 600; }
+.schema .dedans { background: var(--rouge-doux); border: 2px solid #f3c7c3; }
+.schema .dehors { background: var(--vert-doux); border: 2px solid #cfe3cd; }
+.schema b { display: block; font-family: var(--titre); font-size: 34px; margin-bottom: 10px; }
+.schema .dedans b { color: var(--rouge); }
+.schema .dehors b { color: var(--vert); }
+</style></head><body>
+
+<section class="diapo couverture">
+  <div class="interieur">
+    <div class="surtitre">À éviter / À privilégier</div>
+    <h1>De grandes baies, <em>sans surchauffe</em>.</h1>
+    <div class="trait"></div>
+    <div class="sous-titre">Les protections solaires se décident dès les plans.</div>
+    <div class="reperes"><span>Baies</span><span>Volets</span><span>Brise-soleil</span><span>Fenêtres de toit</span></div>
+  </div>
+  <div class="defiler">Faites défiler →</div>
+  <!--PIED-->
+</section>
+
+<section class="diapo">
+  <div class="haut compact"><div class="surtitre">Fenêtres et soleil</div><h1>À éviter</h1><div class="compteur">2/5</div></div>
+  <div class="contenu grand">
+    <div class="colonne non"><h2>Ce qui fait surchauffer</h2><ul>
+      <li>Des baies au sud ou à l'ouest sans protection</li>
+      <li>Compter sur des stores intérieurs</li>
+      <li>Des fenêtres de toit sans occultation</li>
+    </ul></div>
+  </div>
+  <!--PIED-->
+</section>
+
+<section class="diapo">
+  <div class="haut compact"><div class="surtitre">Fenêtres et soleil</div><h1>À privilégier</h1><div class="compteur">3/5</div></div>
+  <div class="contenu grand">
+    <div class="colonne oui"><h2>Ce qui protège</h2><ul>
+      <li>Volets, stores ou brise-soleil à l'extérieur</li>
+      <li>Des protections qui gardent la lumière d'hiver</li>
+      <li>Des volets qui laissent passer l'air la nuit</li>
+    </ul></div>
+  </div>
+  <!--PIED-->
+</section>
+
+<section class="diapo">
+  <div class="haut compact"><div class="surtitre">Pourquoi dehors ?</div><h1>Arrêter le soleil avant la vitre</h1><div class="compteur">4/5</div></div>
+  <div class="contenu grand">
+    <div class="schema">
+      <div class="dedans"><b>Store intérieur</b>Il coupe la lumière, mais la chaleur est déjà entrée.</div>
+      <div class="dehors"><b>Volet extérieur</b>Il arrête le soleil avant qu'il touche la vitre.</div>
+    </div>
+    <div class="retenir"><b>France Rénov' :</b> pour être efficaces, les protections solaires doivent être placées à l'extérieur.</div>
+  </div>
+  <div class="sources">Source : france-renov.gouv.fr, « Protections solaires créant de l'ombrage »</div>
+  <!--PIED-->
+</section>
+
+<section class="diapo fin">
+  <div class="interieur">
+    <div class="surtitre" style="color: var(--orange)">À retenir</div>
+    <h2>Une baie se dessine<br><em>avec sa protection</em>.</h2>
+    <div class="action"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="#c2510c" stroke-width="2" stroke-linejoin="round"/></svg><div><b>Enregistrez ce post</b> pour relire vos plans de façades.</div></div>
+    <div class="action"><svg viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5 2.5 7z M21 3l-11 10" fill="none" stroke="#c2510c" stroke-width="2" stroke-linejoin="round"/></svg><div><b>Envoyez-le</b> à quelqu'un qui dessine sa maison.</div></div>
+  </div>
+  <!--PIED-->
+</section>
+
+</body></html>
