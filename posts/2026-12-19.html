@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr" class="carrousel"><head><meta charset="utf-8"><link rel="stylesheet" href="../gabarits/style.css">
+<style>
+.contenu.grand .colonne { padding: 40px 44px 16px; }
+.contenu.grand .colonne h2 { font-size: 44px; margin-bottom: 30px; }
+.contenu.grand .colonne li { font-size: 35px; line-height: 1.28; margin: 0 0 28px 36px; }
+.colonne.non li::marker { color: var(--rouge); }
+.colonne.oui li::marker { color: var(--vert); }
+.reperes { display: flex; gap: 16px; margin-top: 40px; flex-wrap: wrap; }
+.reperes span { border: 2px solid #3a4a62; color: var(--sur-nuit); border-radius: 999px; padding: 10px 24px; font-size: 26px; font-weight: 600; }
+.papiers { display: flex; flex-direction: column; gap: 22px; }
+.papier { display: grid; grid-template-columns: 70px 1fr; gap: 26px; align-items: start; background: var(--carte); border: 2px solid var(--trait); border-radius: 18px; padding: 30px 34px; }
+.papier .ico { width: 70px; height: 70px; border-radius: 16px; background: var(--vert-doux); border: 2px solid #cfe3cd; display: flex; align-items: center; justify-content: center; }
+.papier h2 { font-family: var(--titre); font-size: 38px; line-height: 1.15; }
+.papier p { font-size: 29px; line-height: 1.36; color: var(--texte-doux); margin-top: 8px; }
+</style></head><body>
+
+<section class="diapo couverture">
+  <div class="interieur">
+    <div class="surtitre">À éviter / À privilégier</div>
+    <h1>Choisir ses artisans <em>sans regret</em>.</h1>
+    <div class="trait"></div>
+    <div class="sous-titre">Tout se vérifie avant de signer le devis.</div>
+    <div class="reperes"><span>Devis</span><span>Assurance</span><span>Paiements</span><span>Écrits</span></div>
+  </div>
+  <div class="defiler">Faites défiler →</div>
+  <!--PIED-->
+</section>
+
+<section class="diapo">
+  <div class="haut compact"><div class="surtitre">Choisir ses artisans</div><h1>À éviter</h1><div class="compteur">2/5</div></div>
+  <div class="contenu grand">
+    <div class="colonne non"><h2>Ce qui coûte cher ensuite</h2><ul>
+      <li>Comparer les devis sur le seul total</li>
+      <li>Un accord à l'oral, sans devis signé</li>
+      <li>Signer sans attestation d'assurance</li>
+      <li>Tout payer avant le début des travaux</li>
+    </ul></div>
+  </div>
+  <!--PIED-->
+</section>
+
+<section class="diapo">
+  <div class="haut compact"><div class="surtitre">Choisir ses artisans</div><h1>À privilégier</h1><div class="compteur">3/5</div></div>
+  <div class="contenu grand">
+    <div class="colonne oui"><h2>Ce qui vous protège</h2><ul>
+      <li>Des devis détaillés, comparés ligne à ligne</li>
+      <li>L'attestation décennale avant de signer</li>
+      <li>Des paiements au fil de l'avancement</li>
+      <li>Chaque modification validée par écrit</li>
+    </ul></div>
+  </div>
+  <!--PIED-->
+</section>
+
+<section class="diapo">
+  <div class="haut compact"><div class="surtitre">Ce que dit la règle</div><h1>L'assurance, noir sur blanc</h1><div class="compteur">4/5</div></div>
+  <div class="contenu grand">
+    <div class="papiers">
+      <div class="papier"><div class="ico"><svg width="40" height="40" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z M14 2v6h6" fill="none" stroke="#3f7d3e" stroke-width="2" stroke-linejoin="round"/></svg></div><div><h2>L'attestation décennale</h2><p>Elle doit être jointe aux devis et à la facture du professionnel.</p></div></div>
+      <div class="papier"><div class="ico"><svg width="40" height="40" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" fill="none" stroke="#3f7d3e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><h2>Remise avant le chantier</h2><p>Le professionnel doit vous la remettre avant l'ouverture du chantier.</p></div></div>
+    </div>
+  </div>
+  <div class="sources">Source : service-public.gouv.fr, « Garantie décennale », page vérifiée le 10 avril 2026</div>
+  <!--PIED-->
+</section>
+
+<section class="diapo fin">
+  <div class="interieur">
+    <div class="surtitre" style="color: var(--orange)">À retenir</div>
+    <h2>Un artisan se choisit <em>sur pièces</em>, pas sur parole.</h2>
+    <div class="action"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="#c2510c" stroke-width="2" stroke-linejoin="round"/></svg><div><b>Enregistrez ce post</b> avant votre prochain devis.</div></div>
+    <div class="action"><svg viewBox="0 0 24 24"><path d="M21 3 3 10.5l7 2.5 2.5 7z M21 3l-11 10" fill="none" stroke="#c2510c" stroke-width="2" stroke-linejoin="round"/></svg><div><b>Envoyez-le</b> à quelqu'un qui prépare des travaux.</div></div>
+  </div>
+  <!--PIED-->
+</section>
+
+</body></html>
